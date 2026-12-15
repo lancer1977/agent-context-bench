@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+/artifacts/
+/.worktrees/
+/comparison.json
+/.serena/
